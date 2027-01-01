@@ -1,0 +1,6 @@
+# Copy to terraform.tfvars locally. NEVER commit terraform.tfvars or *.tfstate.
+aws_region        = "ap-south-1"
+project_name      = "myverse"
+network_mode      = "ipv4" # "ipv4" ($5/mo) or "ipv6_only" ($3.50/mo)
+vault_bucket_name = "replace-with-globally-unique-bucket-name"
+ssh_allowed_cidrs = ["203.0.113.10/32"]
