@@ -17,6 +17,7 @@ resource "aws_lightsail_instance" "app" {
   blueprint_id      = var.lightsail_blueprint_id
   bundle_id         = local.bundle_id
   ip_address_type   = local.ip_address_type
+  user_data         = file("${path.module}/scripts/bootstrap.sh")
 }
 
 resource "aws_lightsail_static_ip" "app" {
