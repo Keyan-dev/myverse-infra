@@ -1,0 +1,31 @@
+# Terraform state, variables, and local providers (NEVER commit)
+.terraform/
+.terraform.lock.hcl.bak
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Secrets and keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs and dumps
+*.log
+logs/
+*.dump
+*.sql.gz
+*.backup
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
